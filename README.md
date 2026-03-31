@@ -13,9 +13,6 @@ This project provides multiple versions of a Bash obfuscator with increasing com
 | v1      | Basic encoding + wrapper                           |
 | v2      | Readable output + chunking                         |
 | v3      | Anti-debugging                                     |
-| v4      | Strong obfuscation (shuffling, indirect execution) |
-| v5      | Advanced (self-mutation, staged decoding, decoys)  |
-
 ---
 
 ## Requirements
