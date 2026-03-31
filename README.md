@@ -12,10 +12,9 @@ This project provides multiple versions of a Bash obfuscator with increasing com
 | ------- | -------------------------------------------------- |
 | v1      | Basic encoding + wrapper                           |
 | v2      | Readable output + chunking                         |
-| v3      | Randomization + noise                              |
-| v4      | Anti-debugging                                     |
-| v5      | Strong obfuscation (shuffling, indirect execution) |
-| v6      | Advanced (self-mutation, staged decoding, decoys)  |
+| v3      | Anti-debugging                                     |
+| v4      | Strong obfuscation (shuffling, indirect execution) |
+| v5      | Advanced (self-mutation, staged decoding, decoys)  |
 
 ---
 
@@ -45,105 +44,6 @@ python3 obfuscate.py < ~/Downloads/test.sh > obf.sh
 ```bash
 chmod +x obf.sh
 ```
-
----
-
-# Releases
-
----
-
-## v1 — Basic Obfuscator
-
-### Features
-
-* Base64 encoding
-* Simple eval wrapper
-
-### Notes
-
-* Minimal protection
-* Easily reversible
-
----
-
-## v2 — Readable Obfuscator
-
-### Features
-
-* Base64 + gzip
-* Payload split into readable chunks
-* Heredoc embedding
-
-### Notes
-
-* Fully copy-pastable
-* Works with complex scripts
-
----
-
-## v3 — Randomized Obfuscator
-
-### Features
-
-* Random variable names
-* Fake functions
-* Noise injection
-
-### Notes
-
-* Harder to follow manually
-* Still linear execution
-
----
-
-## v4 — Anti-Debugging
-
-### Features
-
-* Detects:
-
-  * `bash -x`
-  * `strace`, `ltrace`, `gdb`
-  * `/proc` tracing
-* Timing-based sandbox detection
-
-### Notes
-
-* Stops casual dynamic analysis
-* May fail in restricted environments
-
----
-
-## v5 — Strong Obfuscator
-
-### Features
-
-* Payload fragmentation + shuffling
-* Indirect execution (`case` dispatch)
-* Multi-layer encoding
-* No comments in output
-
-### Notes
-
-* Significantly harder to reconstruct
-* Still text-based
-
----
-
-## v6 — Advanced Obfuscator
-
-### Features
-
-* Runtime self-mutation
-* Delayed staged decoding
-* Fake payload embedding
-* Temporary execution layer
-* Random execution paths
-
-### Notes
-
-* Resistant to static analysis
-* Requires runtime interception to reverse
 
 ---
 
